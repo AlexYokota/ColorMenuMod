@@ -1,0 +1,18 @@
+[controls]
+colormenu_cyclelayer=Layer Cycling
+colormenu_openmenu=Open Color Menu
+
+[ui]
+colormenu_icon=Color Menu
+colormenu_pixeleditor_brush1=1 pixel brush
+colormenu_pixeleditor_brush3=3 pixel brush
+colormenu_pixeleditor_brush5=5 pixel brush
+colormenu_pixeleditor_brushtool=Brush tool
+colormenu_pixeleditor_linetool=Line tool
+colormenu_pixeleditor_undo=Undo
+colormenu_pixeleditor_redo=Redo
+colormenu_colorpicker_pipette=Color Picker - Left Click anywhere on screen to pick that color
+colormenu_colorpicker_addfavorite=Save the current color as a favorite
+colormenu_swatch_region=Left click to paint
+colormenu_swatch_favorite=Left click to select color, right click to remove
+colormenu_slot_regioncolor=Left click to select color, right click to remove
