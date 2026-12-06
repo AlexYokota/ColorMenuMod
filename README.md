@@ -12,7 +12,7 @@ Necesse is pixel art, and its sprites have no color metadata: a wall, a table an
 
 ![The Color Menu with five region swatches and recolored chests and house](preview1.png)
 
-*The main window: five region swatches, the apply, copy and remove tools, the pixel editor, the variant browser and the item, pet and mount window. The house, floors and chests in the background are recolored.*
+*The main window: five region swatches, the apply, copy and remove tools, the pixel editor, the variant browser and the item, pet and mount window. The house, floors, bench and chests in the background are recolored.*
 
 ![The pixel editor showing a bench and its painted regions](preview2.png)
 
